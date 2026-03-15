@@ -1,0 +1,34 @@
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.csproj.AssemblyReference.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.AssemblyInfoInputs.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.AssemblyInfo.cs
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.csproj.CoreCompileInputs.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.deps.json
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.runtimeconfig.json
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.pdb
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboar.700C3CE8.Up2Date
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\refint\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.pdb
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.genruntimeconfig.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\ref\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.deps.json
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.runtimeconfig.json
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.DAL.pdb
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\bin\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.csproj.AssemblyReference.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.AssemblyInfoInputs.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.AssemblyInfo.cs
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.csproj.CoreCompileInputs.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboar.700C3CE8.Up2Date
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\refint\Dashboard.DAL.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.pdb
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\Dashboard.DAL.genruntimeconfig.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.DAL\obj\Debug\net9.0\ref\Dashboard.DAL.dll

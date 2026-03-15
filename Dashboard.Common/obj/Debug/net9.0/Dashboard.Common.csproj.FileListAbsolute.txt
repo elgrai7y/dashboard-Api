@@ -1,0 +1,23 @@
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.deps.json
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.AssemblyInfoInputs.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.AssemblyInfo.cs
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.csproj.CoreCompileInputs.cache
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\refint\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Dashboard\Dashboard.Common\obj\Debug\net9.0\ref\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.deps.json
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\bin\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.csproj.AssemblyReference.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.AssemblyInfoInputs.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.AssemblyInfo.cs
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.csproj.CoreCompileInputs.cache
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\refint\Dashboard.Common.dll
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\Dashboard.Common.pdb
+F:\ITI SD\.Net\API\Day14 - API\Dashboard\Dashboard.Common\obj\Debug\net9.0\ref\Dashboard.Common.dll

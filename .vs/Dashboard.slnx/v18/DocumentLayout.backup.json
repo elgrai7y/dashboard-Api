@@ -1,0 +1,853 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\auth\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\auth\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\generalresult\\generalresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\generalresult\\generalresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\role\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\role\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\dashboard.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\dashboard.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dashboard.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dashboard.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\servicesextention\\bllservicesextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\servicesextention\\bllservicesextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\managers\\image\\imagemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\managers\\image\\imagemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\image\\imageuploadresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\image\\imageuploadresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\image\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\image\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\repositories\\productrepository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\repositories\\productrepository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\filters\\productfiltersparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\filters\\productfiltersparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\managers\\product\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\managers\\product\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\managers\\product\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\managers\\product\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\filters\\basefiltersparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\filters\\basefiltersparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\repositories\\productrepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\repositories\\productrepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\pagination\\paginationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\pagination\\paginationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\pagination\\paginationmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\pagination\\paginationmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\pagination\\pageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\pagination\\pageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\mappers\\errors\\errormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\mappers\\errors\\errormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\mappers\\errors\\ierrormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\mappers\\errors\\ierrormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.common\\generalresult\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B980760C-E6BA-4EF6-9510-0821B8F6CD40}|Dashboard.Common\\Dashboard.Common.csproj|solutionrelative:dashboard.common\\generalresult\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\product\\producteditdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\product\\producteditdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\repositories\\genircrepository\\geniricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\repositories\\genircrepository\\geniricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\validators\\product\\productcreatevalidations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\validators\\product\\productcreatevalidations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\models\\iauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\models\\iauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\seeddataprovider\\seeddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\seeddataprovider\\seeddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.bll\\dtos\\product\\productreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{083A7FAD-F19E-4CE1-8650-3BCF05220C56}|Dashboard.BLL\\Dashboard.BLL.csproj|solutionrelative:dashboard.bll\\dtos\\product\\productreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\repositories\\genircrepository\\igeniricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\repositories\\genircrepository\\igeniricrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\servicesextention\\dalservicesextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\servicesextention\\dalservicesextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\configration\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\configration\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|f:\\iti sd\\.net\\api\\day14 - api\\dashboard\\dashboard.dal\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29064964-91D8-44B1-B2A8-7EC106244915}|Dashboard.DAL\\Dashboard.DAL.csproj|solutionrelative:dashboard.dal\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateRoleDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Role\\CreateRoleDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Role\\CreateRoleDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Role\\CreateRoleDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Role\\CreateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:28:47.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\RoleController.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:24:44.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\AccountController.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACUAAADAzMzMzMwSwDMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T02:24:23.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\appsettings.json",
+              "RelativeDocumentMoniker": "Dashboard\\appsettings.json",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\appsettings.json",
+              "RelativeToolTip": "Dashboard\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-09T22:40:48.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Program.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Program.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Program.cs",
+              "RelativeToolTip": "Dashboard\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:34:51.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAewA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:24:59.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\ProductController.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:35:39.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginResultDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\LoginResultDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Auth\\LoginResultDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\LoginResultDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Auth\\LoginResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:02:43.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneralResult.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\GeneralResult\\GeneralResult.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\GeneralResult\\GeneralResult.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\GeneralResult\\GeneralResult.cs",
+              "RelativeToolTip": "Dashboard.Common\\GeneralResult\\GeneralResult.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAMwBoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:43:27.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Settings\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Settings\\JwtSettings.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Settings\\JwtSettings.cs",
+              "RelativeToolTip": "Dashboard.Common\\Settings\\JwtSettings.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T22:45:07.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Context\\AppDbContext.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:41:35.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:25:17.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Models\\ApplicationRole.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\ApplicationRole.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Models\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:25:48.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.DAL.csproj",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Dashboard.DAL.csproj",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Dashboard.DAL.csproj",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Dashboard.DAL.csproj",
+              "RelativeToolTip": "Dashboard.DAL\\Dashboard.DAL.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T21:43:15.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Models\\ApplicationUser.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:20:05.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260313012339_InitialCreate.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Migrations\\20260313012339_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:23:39.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BLLServicesExtention.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\ServicesExtention\\BLLServicesExtention.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\ServicesExtention\\BLLServicesExtention.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\ServicesExtention\\BLLServicesExtention.cs",
+              "RelativeToolTip": "Dashboard.BLL\\ServicesExtention\\BLLServicesExtention.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:36:30.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dashboard.BLL.csproj",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Dashboard.BLL.csproj",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Dashboard.BLL.csproj",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Dashboard.BLL.csproj",
+              "RelativeToolTip": "Dashboard.BLL\\Dashboard.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T00:53:51.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dashboard.csproj",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Dashboard.csproj",
+              "RelativeDocumentMoniker": "Dashboard\\Dashboard.csproj",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Dashboard.csproj",
+              "RelativeToolTip": "Dashboard\\Dashboard.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T22:40:33.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\ProductRepository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Repositories\\ProductRepository\\ProductRepository.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\ProductRepository\\ProductRepository.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Repositories\\ProductRepository\\ProductRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAnwB0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:24:02.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\ProductRepository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Repositories\\ProductRepository\\IProductRepository.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\ProductRepository\\IProductRepository.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Repositories\\ProductRepository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:24:00.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ImageUploadDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Image\\ImageUploadDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Image\\ImageUploadDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Image\\ImageUploadDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Image\\ImageUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:20:30.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ImageUploadResultDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Image\\ImageUploadResultDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Image\\ImageUploadResultDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Image\\ImageUploadResultDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Image\\ImageUploadResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:20:50.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ImageController.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\ImageController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\ImageController.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard\\Controllers\\ImageController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\ImageController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwBQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:33:22.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ImageManager.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Image\\ImageManager.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Managers\\Image\\ImageManager.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Image\\ImageManager.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Managers\\Image\\ImageManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:21:31.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Product\\ProductManager.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Managers\\Product\\ProductManager.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Product\\ProductManager.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Managers\\Product\\ProductManager.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAQwLMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:15:41.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IProductManager.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Product\\IProductManager.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Managers\\Product\\IProductManager.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Managers\\Product\\IProductManager.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Managers\\Product\\IProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAClAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:11:58.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductFiltersParameters.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Filters\\ProductFiltersParameters.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Filters\\ProductFiltersParameters.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Filters\\ProductFiltersParameters.cs",
+              "RelativeToolTip": "Dashboard.Common\\Filters\\ProductFiltersParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:21:30.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BaseFiltersParameters.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Filters\\BaseFiltersParameters.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Filters\\BaseFiltersParameters.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Filters\\BaseFiltersParameters.cs",
+              "RelativeToolTip": "Dashboard.Common\\Filters\\BaseFiltersParameters.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:16:00.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PaginationParameters.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PaginationParameters.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Pagination\\PaginationParameters.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PaginationParameters.cs",
+              "RelativeToolTip": "Dashboard.Common\\Pagination\\PaginationParameters.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA+wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:55:55.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaginationMetaData.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PaginationMetaData.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Pagination\\PaginationMetaData.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PaginationMetaData.cs",
+              "RelativeToolTip": "Dashboard.Common\\Pagination\\PaginationMetaData.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvw8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:56:43.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PageResult.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PageResult.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\Pagination\\PageResult.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\Pagination\\PageResult.cs",
+              "RelativeToolTip": "Dashboard.Common\\Pagination\\PageResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T00:57:01.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IErrorMapper.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Mappers\\Errors\\IErrorMapper.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Mappers\\Errors\\IErrorMapper.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Mappers\\Errors\\IErrorMapper.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Mappers\\Errors\\IErrorMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:51:51.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ErrorMapper.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Mappers\\Errors\\ErrorMapper.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Mappers\\Errors\\ErrorMapper.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Mappers\\Errors\\ErrorMapper.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Mappers\\Errors\\ErrorMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:12:21.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Error.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\GeneralResult\\Error.cs",
+              "RelativeDocumentMoniker": "Dashboard.Common\\GeneralResult\\Error.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.Common\\GeneralResult\\Error.cs",
+              "RelativeToolTip": "Dashboard.Common\\GeneralResult\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:43:07.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductEditDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductEditDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Product\\ProductEditDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductEditDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Product\\ProductEditDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBQwA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:12:11.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "Dashboard.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIAywA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:42:56.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Models\\Product.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\Product.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:30:47.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GeniricRepository.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\GenircRepository\\GeniricRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Repositories\\GenircRepository\\GeniricRepository.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\GenircRepository\\GeniricRepository.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Repositories\\GenircRepository\\GeniricRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:18:27.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "Dashboard.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:43:19.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ProductCreateValidations.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Validators\\Product\\ProductCreateValidations.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\Validators\\Product\\ProductCreateValidations.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\Validators\\Product\\ProductCreateValidations.cs",
+              "RelativeToolTip": "Dashboard.BLL\\Validators\\Product\\ProductCreateValidations.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwDkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:32:07.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Product\\ProductCreateDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductCreateDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Product\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:12:10.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IAuditableEntity.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\IAuditableEntity.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Models\\IAuditableEntity.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\IAuditableEntity.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Models\\IAuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:00:45.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SeedDataProvider.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\SeedDataProvider\\SeedDataProvider.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\SeedDataProvider\\SeedDataProvider.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\SeedDataProvider\\SeedDataProvider.cs",
+              "RelativeToolTip": "Dashboard.DAL\\SeedDataProvider\\SeedDataProvider.cs",
+              "ViewState": "AgIAAAkAAACAmZmZmZklwBAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:00:37.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductReadDto.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductReadDto.cs",
+              "RelativeDocumentMoniker": "Dashboard.BLL\\DTOs\\Product\\ProductReadDto.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.BLL\\DTOs\\Product\\ProductReadDto.cs",
+              "RelativeToolTip": "Dashboard.BLL\\DTOs\\Product\\ProductReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:12:12.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IGeniricRepository.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\GenircRepository\\IGeniricRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Repositories\\GenircRepository\\IGeniricRepository.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Repositories\\GenircRepository\\IGeniricRepository.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Repositories\\GenircRepository\\IGeniricRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:20:22.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DALServicesExtention.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\ServicesExtention\\DALServicesExtention.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\ServicesExtention\\DALServicesExtention.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\ServicesExtention\\DALServicesExtention.cs",
+              "RelativeToolTip": "Dashboard.DAL\\ServicesExtention\\DALServicesExtention.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwC4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:37:51.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Configration\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Configration\\ProductConfiguration.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Configration\\ProductConfiguration.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Configration\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:34:58.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Category.cs",
+              "DocumentMoniker": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Dashboard.DAL\\Data\\Models\\Category.cs",
+              "ToolTip": "F:\\ITI SD\\.Net\\API\\Day14 - API\\Dashboard\\Dashboard.DAL\\Data\\Models\\Category.cs",
+              "RelativeToolTip": "Dashboard.DAL\\Data\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:00:43.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

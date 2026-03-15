@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Common/">
+    <Project Path="Dashboard.Common/Dashboard.Common.csproj" Id="b980760c-e6ba-4ef6-9510-0821b8f6cd40" />
+  </Folder>
+  <Project Path="Dashboard.BLL/Dashboard.BLL.csproj" Id="083a7fad-f19e-4ce1-8650-3bcf05220c56" />
+  <Project Path="Dashboard.DAL/Dashboard.DAL.csproj" Id="29064964-91d8-44b1-b2a8-7ec106244915" />
+  <Project Path="Dashboard/Dashboard.csproj" />
+</Solution>
